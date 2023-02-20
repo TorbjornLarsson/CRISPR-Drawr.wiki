@@ -12,7 +12,7 @@
 The project is 6 months long.
 * Initial and revised plan is done.
 
-![220401~2](https://user-images.githubusercontent.com/25792353/161271731-30b213d1-68cb-4b41-93d4-73a7ef7f20b6.PNG)
+<img width="571" alt="Revised_plan_Gantt" src="https://user-images.githubusercontent.com/25792353/220131880-fc3fea59-cb75-41cc-947b-248688bdd589.png">
 
 ## Data
 
@@ -28,8 +28,6 @@ The project is 6 months long.
 
 ## Analyses
 TBD
-
-![220508 Project workflow](https://user-images.githubusercontent.com/25792353/167295171-ed3f5611-5700-49f0-b078-db7cc07f536a.png)
 
 ### Basic analyses 
 TBD
