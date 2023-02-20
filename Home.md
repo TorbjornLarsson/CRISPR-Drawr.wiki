@@ -34,7 +34,7 @@ TBD
 
 ## Project Organization
 
-![220502_corrected_simplified_folder_structure](https://user-images.githubusercontent.com/25792353/166432546-fa840738-9538-4cf5-b3c8-30c6bdbd89b1.PNG)
+<img width="145" alt="Skärmbild 2023-02-20 155132" src="https://user-images.githubusercontent.com/25792353/220138959-56cfdc11-dba4-4f27-af8d-ea4cd4faf1d0.png">
 
 ## Potential Benefits
 
